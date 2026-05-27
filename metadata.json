@@ -1,0 +1,6 @@
+{
+  "name": "ExamShield India",
+  "description": "Government-grade secure exam ecosystem preventing question leaks via end-to-end encryption, multi-auth approval workflow, AI OCR leak monitoring, smart watermarking, and blockchain-audited ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Solid Shield Back shadow - National Blue -->
+    <path
+        android:pathData="M54,16 L88,29 L88,56 C88,76.5 73.5,95.2 54,100 C34.5,95.2 20,76.5 20,56 L20,29 Z"
+        android:fillColor="#1565C0" />
+    <!-- Saffron Inner Accent Layer - Saffron Orange -->
+    <path
+        android:pathData="M54,22 L81,32.5 L81,56 C81,72.2 69.5,87 54,91 C38.5,87 27,72.2 27,56 L27,32.5 Z"
+        android:fillColor="#EF6C00" />
+    <!-- White Lock Silhouette - Gaining maximum visual weight -->
+    <path
+        android:pathData="M54,36 C49.6,36 46,39.6 46,44 L46,49 L41,49 L41,72 L67,72 L67,49 L62,49 L62,44 C62,39.6 58.4,36 54,36 Z M54,42 C55.1,42 56,42.9 56,44 L56,49 L52,49 L52,44 C52,42.9 52.9,42 54,42 Z M54,55 C56.2,55 58,56.8 58,59 C58,60.6 57.1,62.1 55.7,62.7 L57,67 L51,67 L52.3,62.7 C50.9,62.1 50,60.6 50,59 C50,56.8 51.8,55 54,55 Z"
+        android:fillColor="#FFFFFF" />
+</vector>
